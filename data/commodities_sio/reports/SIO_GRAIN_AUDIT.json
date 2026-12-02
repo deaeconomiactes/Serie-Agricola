@@ -1,8 +1,8 @@
 {
   "schema_version": "sio-transactions-v2",
-  "input_sha256": "7a6cd74fbb5d555bd7383a39bdb2253897ec03bcc086a93e45942ac1f03d3b33",
-  "input_rows": 1057,
-  "eligible_events": 1057,
+  "input_sha256": "ef3e0b10ded6f72270ebe531142ea6efaffa5ca6d4cc9d5038b36d1b4cc5269c",
+  "input_rows": 1058,
+  "eligible_events": 1058,
   "exact_repeated_events_omitted": 0,
   "rejected": {},
   "dimensions": [
@@ -25,7 +25,7 @@
   "profile": {
     "fecha": {
       "missing": 0,
-      "distinct_nonmissing": 73
+      "distinct_nonmissing": 74
     },
     "commodity": {
       "missing": 0,
@@ -44,7 +44,7 @@
       "distinct_nonmissing": 1
     },
     "condicion_comercial": {
-      "missing": 1057,
+      "missing": 1058,
       "distinct_nonmissing": 0
     },
     "lugar_entrega": {
@@ -52,7 +52,7 @@
       "distinct_nonmissing": 42
     },
     "precio_puesto_en": {
-      "missing": 1057,
+      "missing": 1058,
       "distinct_nonmissing": 0
     },
     "procedencia": {
@@ -77,7 +77,7 @@
     },
     "fecha_entrega": {
       "missing": 590,
-      "distinct_nonmissing": 131
+      "distinct_nonmissing": 132
     },
     "fuera_de_termino": {
       "missing": 590,
@@ -97,15 +97,15 @@
     },
     "precio": {
       "missing": 0,
-      "distinct_nonmissing": 375
+      "distinct_nonmissing": 376
     },
     "id_operacion_sio": {
       "missing": 0,
-      "distinct_nonmissing": 1057
+      "distinct_nonmissing": 1058
     },
     "fecha_descarga_snapshot": {
       "missing": 0,
-      "distinct_nonmissing": 78
+      "distinct_nonmissing": 79
     }
   },
   "baseline_public": {
@@ -126,12 +126,12 @@
       "rows_multiple_delivery": 103
     }
   },
-  "homogeneous_series": 917,
+  "homogeneous_series": 918,
   "rows_by_output": {
-    "diario": 951,
-    "mensual": 935,
-    "ultimos": 917,
-    "semaforo": 935,
+    "diario": 952,
+    "mensual": 936,
+    "ultimos": 918,
+    "semaforo": 936,
     "resumen": 1
   },
   "multi_delivery_groups_after": 0,
