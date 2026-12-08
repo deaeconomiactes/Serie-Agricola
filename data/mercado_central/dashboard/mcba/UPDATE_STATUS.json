@@ -1,8 +1,8 @@
 {
   "source": "Mercado Central de Buenos Aires",
-  "requested_date": "2026-12-04",
-  "attempted_at": "2026-12-04T22:30:26.750668Z",
-  "status": "UPDATED",
+  "requested_date": "2026-12-08",
+  "attempted_at": "2026-12-08T04:20:53.668161Z",
+  "status": "NO_OP_ALREADY_CURRENT",
   "last_observation_date": "2026-12-04",
   "last_successful_update": "2026-12-04T22:31:14.126176Z",
   "row_count": 4444,
