@@ -1,8 +1,8 @@
 {
   "schema_version": "sio-transactions-v2",
-  "input_sha256": "80ddd3f2db1b64a4266c0be1adbc8f8e1070e74cf06450722e73d990bbf9f303",
-  "input_rows": 1105,
-  "eligible_events": 1105,
+  "input_sha256": "0d4059f2d10c2ca1a5367a7edcf02ef5b7d23bb635d0dfe08ff24cee1973cf53",
+  "input_rows": 1117,
+  "eligible_events": 1117,
   "exact_repeated_events_omitted": 0,
   "rejected": {},
   "dimensions": [
@@ -25,7 +25,7 @@
   "profile": {
     "fecha": {
       "missing": 0,
-      "distinct_nonmissing": 78
+      "distinct_nonmissing": 79
     },
     "commodity": {
       "missing": 0,
@@ -44,7 +44,7 @@
       "distinct_nonmissing": 1
     },
     "condicion_comercial": {
-      "missing": 1105,
+      "missing": 1117,
       "distinct_nonmissing": 0
     },
     "lugar_entrega": {
@@ -52,12 +52,12 @@
       "distinct_nonmissing": 42
     },
     "precio_puesto_en": {
-      "missing": 1105,
+      "missing": 1117,
       "distinct_nonmissing": 0
     },
     "procedencia": {
       "missing": 0,
-      "distinct_nonmissing": 475
+      "distinct_nonmissing": 478
     },
     "condicion_pago": {
       "missing": 559,
@@ -77,7 +77,7 @@
     },
     "fecha_entrega": {
       "missing": 590,
-      "distinct_nonmissing": 147
+      "distinct_nonmissing": 151
     },
     "fuera_de_termino": {
       "missing": 590,
@@ -89,7 +89,7 @@
     },
     "volumen": {
       "missing": 0,
-      "distinct_nonmissing": 408
+      "distinct_nonmissing": 411
     },
     "volumen_unidad": {
       "missing": 0,
@@ -97,15 +97,15 @@
     },
     "precio": {
       "missing": 0,
-      "distinct_nonmissing": 385
+      "distinct_nonmissing": 388
     },
     "id_operacion_sio": {
       "missing": 0,
-      "distinct_nonmissing": 1105
+      "distinct_nonmissing": 1117
     },
     "fecha_descarga_snapshot": {
       "missing": 0,
-      "distinct_nonmissing": 83
+      "distinct_nonmissing": 84
     }
   },
   "baseline_public": {
@@ -126,12 +126,12 @@
       "rows_multiple_delivery": 103
     }
   },
-  "homogeneous_series": 956,
+  "homogeneous_series": 965,
   "rows_by_output": {
-    "diario": 990,
-    "mensual": 974,
-    "ultimos": 956,
-    "semaforo": 974,
+    "diario": 999,
+    "mensual": 983,
+    "ultimos": 965,
+    "semaforo": 983,
     "resumen": 1
   },
   "multi_delivery_groups_after": 0,
