@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-09T11:26:24.570986Z",
+  "attempted_at": "2026-12-10T08:33:46.463104Z",
   "last_observation_date": "2026-10-05",
   "last_successful_update": "2026-10-06T13:34:47.388718Z",
-  "requested_date": "2026-12-09",
+  "requested_date": "2026-12-10",
   "result": "NO_PUBLICATION",
   "source": "MAGyP",
   "source_status": "MAGYP_LAST_VALID",
