@@ -13,7 +13,7 @@
       ],
       "frequency": "mensual",
       "last_observation_date": "2026-11-01",
-      "last_successful_update": "2026-12-10T11:00:57.924796Z",
+      "last_successful_update": "2026-12-11T11:54:35.408526Z",
       "status": "UPDATED",
       "automatic_update": true,
       "workflow": "magyp-commodities-review.yml",
@@ -24,8 +24,8 @@
       "unit": [
         "TN"
       ],
-      "requested_date": "2026-12-10",
-      "attempted_at": "2026-12-10T11:00:57.959670+00:00",
+      "requested_date": "2026-12-11",
+      "attempted_at": "2026-12-11T11:54:35.443503+00:00",
       "diagnostic_note": null,
       "evidence": null,
       "historical_coverage": {
@@ -65,7 +65,7 @@
       ],
       "history_automation": "Reproducible CLI; periodic current-family workflow remains independent",
       "effective_data_last_observation_date": "2026-11-01",
-      "effective_data_last_capture": "2026-12-10T11:00:57.924796Z"
+      "effective_data_last_capture": "2026-12-11T11:54:35.408526Z"
     },
     {
       "source_family": "magyp_board",
@@ -78,8 +78,8 @@
         "ROSARIO"
       ],
       "frequency": "diaria",
-      "last_observation_date": "2026-12-08",
-      "last_successful_update": "2026-12-10T11:01:00.052877Z",
+      "last_observation_date": "2026-12-09",
+      "last_successful_update": "2026-12-11T11:54:37.707909Z",
       "status": "UPDATED",
       "automatic_update": true,
       "workflow": "magyp-commodities-review.yml",
@@ -90,8 +90,8 @@
       "unit": [
         "TN"
       ],
-      "requested_date": "2026-12-10",
-      "attempted_at": "2026-12-10T11:01:00.107736+00:00",
+      "requested_date": "2026-12-11",
+      "attempted_at": "2026-12-11T11:54:37.767355+00:00",
       "diagnostic_note": null,
       "evidence": null,
       "historical_coverage": {
@@ -129,8 +129,8 @@
         "MAGyP current publication"
       ],
       "history_automation": "Reproducible CLI; periodic current-family workflow remains independent",
-      "effective_data_last_observation_date": "2026-12-08",
-      "effective_data_last_capture": "2026-12-10T11:01:00.052877Z"
+      "effective_data_last_observation_date": "2026-12-09",
+      "effective_data_last_capture": "2026-12-11T11:54:37.707909Z"
     },
     {
       "source_family": "magyp_fas",
@@ -139,8 +139,8 @@
         "Argentina / paridad teórica"
       ],
       "frequency": "diaria cuando publica",
-      "last_observation_date": "2026-12-09",
-      "last_successful_update": "2026-12-10T11:01:04.052121Z",
+      "last_observation_date": "2026-12-10",
+      "last_successful_update": "2026-12-11T11:54:41.811681Z",
       "status": "UPDATED",
       "automatic_update": true,
       "workflow": "magyp-commodities-review.yml",
@@ -153,8 +153,8 @@
         "Sin identificar",
         "TN"
       ],
-      "requested_date": "2026-12-10",
-      "attempted_at": "2026-12-10T11:01:04.123915+00:00",
+      "requested_date": "2026-12-11",
+      "attempted_at": "2026-12-11T11:54:41.887471+00:00",
       "diagnostic_note": null,
       "evidence": null,
       "historical_coverage": {
@@ -193,8 +193,8 @@
         "MAGyP current publication"
       ],
       "history_automation": "Reproducible CLI; periodic current-family workflow remains independent",
-      "effective_data_last_observation_date": "2026-12-09",
-      "effective_data_last_capture": "2026-12-10T11:01:04.052121Z"
+      "effective_data_last_observation_date": "2026-12-10",
+      "effective_data_last_capture": "2026-12-11T11:54:41.811681Z"
     },
     {
       "source_family": "magyp_fob",
@@ -215,8 +215,8 @@
       "unit": [
         "Sin identificar"
       ],
-      "requested_date": "2026-12-10",
-      "attempted_at": "2026-12-10T11:01:06.241641+00:00",
+      "requested_date": "2026-12-11",
+      "attempted_at": "2026-12-11T11:54:43.987889+00:00",
       "diagnostic_note": null,
       "evidence": null,
       "historical_coverage": {
@@ -312,21 +312,21 @@
         "KANSAS"
       ],
       "frequency": "diaria cuando publica",
-      "last_observation_date": "2026-12-04",
-      "last_successful_update": "2026-12-09T07:27:25.350454Z",
-      "status": "PIPELINE_ERROR",
+      "last_observation_date": "2026-12-10",
+      "last_successful_update": "2026-12-11T11:54:46.081775Z",
+      "status": "UPDATED",
       "automatic_update": true,
       "workflow": "magyp-commodities-review.yml",
-      "notes": "Familia independiente; sin interpolación. Fecha publicada ausente",
+      "notes": "Familia independiente; sin interpolación.",
       "currency": [
         "USD"
       ],
       "unit": [
         "TN"
       ],
-      "requested_date": "2026-12-10",
-      "attempted_at": "2026-12-10T11:01:08.312797+00:00",
-      "diagnostic_note": "Fecha publicada ausente",
+      "requested_date": "2026-12-11",
+      "attempted_at": "2026-12-11T11:54:46.399263+00:00",
+      "diagnostic_note": null,
       "evidence": null,
       "historical_coverage": {
         "oldest_verified_date": "1995-01-02",
@@ -361,8 +361,8 @@
         "MAGyP current publication"
       ],
       "history_automation": "Reproducible CLI; periodic current-family workflow remains independent",
-      "effective_data_last_observation_date": "2026-12-04",
-      "effective_data_last_capture": "2026-12-09T07:27:25.350454Z"
+      "effective_data_last_observation_date": "2026-12-10",
+      "effective_data_last_capture": "2026-12-11T11:54:46.081775Z"
     },
     {
       "source_family": "mcba",
