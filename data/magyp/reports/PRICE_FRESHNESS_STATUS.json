@@ -413,8 +413,8 @@
       "source": "Mercado Central de Buenos Aires",
       "market": "Mercado Central de Buenos Aires",
       "frequency": "mensual derivada de observaciones diarias",
-      "last_observation_date": "2026-12-10",
-      "last_successful_update": "2026-12-11T07:39:23.045614Z",
+      "last_observation_date": "2026-12-11",
+      "last_successful_update": "2026-12-12T07:43:15.624415Z",
       "status": "UPDATED",
       "automatic_update": true,
       "workflow": "update-mcba-monthly-central.yml",
@@ -425,8 +425,8 @@
       "unit": [
         "kg"
       ],
-      "requested_date": "2026-12-11",
-      "attempted_at": "2026-12-11T07:38:48.058821Z",
+      "requested_date": "2026-12-12",
+      "attempted_at": "2026-12-12T07:42:42.694302Z",
       "diagnostic_note": null,
       "evidence": null
     },
