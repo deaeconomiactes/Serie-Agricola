@@ -1,11 +1,11 @@
 {
   "source": "Mercado Central de Buenos Aires",
   "requested_date": "2026-12-16",
-  "attempted_at": "2026-12-16T07:24:34.850998Z",
+  "attempted_at": "2026-12-16T22:38:47.537885Z",
   "status": "UPDATED",
-  "last_observation_date": "2026-12-15",
-  "last_successful_update": "2026-12-16T07:25:12.743449Z",
-  "row_count": 4476,
+  "last_observation_date": "2026-12-16",
+  "last_successful_update": "2026-12-16T22:39:22.801122Z",
+  "row_count": 4482,
   "frequency": "mensual derivada de observaciones diarias",
   "source_url": "https://www.mercadocentral.gob.ar/informaci%C3%B3n/precios-mayoristas"
 }
