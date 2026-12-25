@@ -1,8 +1,8 @@
 {
-  "attempted_at": "2026-12-24T20:59:09.616641Z",
+  "attempted_at": "2026-12-25T23:27:53.433847Z",
   "last_observation_date": "2026-10-05",
   "last_successful_update": "2026-10-06T13:34:47.388718Z",
-  "requested_date": "2026-12-24",
+  "requested_date": "2026-12-25",
   "result": "PIPELINE_ERROR",
   "source": "MAGyP",
   "source_status": "MAGYP_LAST_VALID",
