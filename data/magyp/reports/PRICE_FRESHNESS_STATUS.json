@@ -391,12 +391,12 @@
       "source": "Legacy",
       "market": "Mercado de Corrientes",
       "frequency": "según planilla",
-      "last_observation_date": "2026-08-25",
+      "last_observation_date": "2026-12-25",
       "last_successful_update": null,
       "status": "STATIC",
       "automatic_update": false,
       "workflow": null,
-      "notes": "Fuente legacy principal, actualización manual. 115 filas futuras excluidas del indicador, igual que en el dashboard; originales conservados.",
+      "notes": "Fuente legacy principal, actualización manual.",
       "currency": [
         "Sin identificar"
       ],
@@ -458,8 +458,8 @@
       "source": "SIO Granos / Secretaría de Agricultura",
       "market": "plazas informadas",
       "frequency": "transaccional / snapshot diario",
-      "last_observation_date": "2026-12-24",
-      "last_successful_update": "2026-12-24T19:36:12",
+      "last_observation_date": "2026-12-25",
+      "last_successful_update": "2026-12-25T19:23:13",
       "status": "UPDATED",
       "automatic_update": true,
       "workflow": "update-sio-commodities.yml",
@@ -472,7 +472,7 @@
         "TN"
       ],
       "requested_date": null,
-      "attempted_at": "2026-12-24T19:36:14.692310+00:00",
+      "attempted_at": "2026-12-25T19:23:16.160844+00:00",
       "diagnostic_note": null,
       "evidence": null
     }
