@@ -24,8 +24,8 @@
       "unit": [
         "TN"
       ],
-      "requested_date": "2026-12-24",
-      "attempted_at": "2026-12-25T02:53:09.331200+00:00",
+      "requested_date": "2026-12-25",
+      "attempted_at": "2026-12-26T02:44:09.666850+00:00",
       "diagnostic_note": "Servicio HTTP no disponible; última salida preservada",
       "evidence": null,
       "historical_coverage": {
@@ -90,8 +90,8 @@
       "unit": [
         "TN"
       ],
-      "requested_date": "2026-12-24",
-      "attempted_at": "2026-12-25T02:53:11.456581+00:00",
+      "requested_date": "2026-12-25",
+      "attempted_at": "2026-12-26T02:44:11.766189+00:00",
       "diagnostic_note": "Servicio HTTP no disponible; última salida preservada",
       "evidence": null,
       "historical_coverage": {
@@ -153,8 +153,8 @@
         "Sin identificar",
         "TN"
       ],
-      "requested_date": "2026-12-24",
-      "attempted_at": "2026-12-25T02:53:13.436518+00:00",
+      "requested_date": "2026-12-25",
+      "attempted_at": "2026-12-26T02:44:13.728106+00:00",
       "diagnostic_note": "Servicio HTTP no disponible; última salida preservada",
       "evidence": null,
       "historical_coverage": {
@@ -215,8 +215,8 @@
       "unit": [
         "Sin identificar"
       ],
-      "requested_date": "2026-12-24",
-      "attempted_at": "2026-12-25T02:53:15.565947+00:00",
+      "requested_date": "2026-12-25",
+      "attempted_at": "2026-12-26T02:44:15.817938+00:00",
       "diagnostic_note": "Servicio HTTP no disponible; última salida preservada",
       "evidence": null,
       "historical_coverage": {
@@ -324,8 +324,8 @@
       "unit": [
         "TN"
       ],
-      "requested_date": "2026-12-24",
-      "attempted_at": "2026-12-25T02:53:17.518155+00:00",
+      "requested_date": "2026-12-25",
+      "attempted_at": "2026-12-26T02:44:17.890986+00:00",
       "diagnostic_note": "Servicio HTTP no disponible; última salida preservada",
       "evidence": null,
       "historical_coverage": {
