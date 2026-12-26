@@ -6,21 +6,21 @@ Controlar la captura incremental de snapshots de últimas operaciones SIO. Esta 
 
 ## Última corrida
 
-- Fecha/hora de captura: 2026-12-25T19:23:13.
-- Archivo raw usado: `SIO_latest_GetOperaciones_20261225_192313.json`.
+- Fecha/hora de captura: 2026-12-26T18:14:34.
+- Archivo raw usado: `SIO_latest_GetOperaciones_20261226_181434.json`.
 - Histórico persistente usado: `data/commodities_sio/processed/COMMODITIES_SIO_HISTORICO_SNAPSHOTS.csv`.
 - Histórico liviano versionable: `data/commodities_sio/dashboard/COMMODITIES_SIO_HISTORICO_SNAPSHOTS_LIVIANO.csv`.
-- Operaciones latest válidas: 2.
-- Operaciones nuevas respecto de capturas anteriores: 2.
+- Operaciones latest válidas: 9.
+- Operaciones nuevas respecto de capturas anteriores: 9.
 - Duplicados omitidos respecto de capturas anteriores: 0.
-- Filas acumuladas: 1246.
+- Filas acumuladas: 1255.
 - Fecha mínima de operaciones acumuladas: 2026-09-09.
-- Fecha máxima de operaciones acumuladas: 2026-12-25.
+- Fecha máxima de operaciones acumuladas: 2026-12-26.
 - Monedas latest: ARS.
-- Commodities latest: TRIGO PAN.
-- Precios válidos positivos latest: 2.
-- Precios cero latest: 0.
-- Filas aptas para dashboard por fecha, commodity, moneda, unidad y precio positivo: 2/2.
+- Commodities latest: Soja, TRIGO PAN.
+- Precios válidos positivos latest: 8.
+- Precios cero latest: 1.
+- Filas aptas para dashboard por fecha, commodity, moneda, unidad y precio positivo: 8/9.
 - Estado: apto para regenerar agregados livianos sólo dentro de las series con metadatos homogéneos.
 
 ## Limitaciones
