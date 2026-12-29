@@ -458,8 +458,8 @@
       "source": "SIO Granos / Secretaría de Agricultura",
       "market": "plazas informadas",
       "frequency": "transaccional / snapshot diario",
-      "last_observation_date": "2026-12-28",
-      "last_successful_update": "2026-12-28T23:26:43",
+      "last_observation_date": "2026-12-29",
+      "last_successful_update": "2026-12-29T20:53:41",
       "status": "UPDATED",
       "automatic_update": true,
       "workflow": "update-sio-commodities.yml",
@@ -472,7 +472,7 @@
         "TN"
       ],
       "requested_date": null,
-      "attempted_at": "2026-12-28T23:26:45.533462+00:00",
+      "attempted_at": "2026-12-29T20:53:42.941348+00:00",
       "diagnostic_note": null,
       "evidence": null
     }
