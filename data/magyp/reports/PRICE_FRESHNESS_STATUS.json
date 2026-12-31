@@ -14,19 +14,19 @@
       "frequency": "mensual",
       "last_observation_date": "2026-11-01",
       "last_successful_update": "2026-12-30T03:14:21.861572Z",
-      "status": "UPDATED",
+      "status": "SOURCE_UNAVAILABLE",
       "automatic_update": true,
       "workflow": "magyp-commodities-review.yml",
-      "notes": "Familia independiente; sin interpolación.",
+      "notes": "Familia independiente; sin interpolación. Servicio HTTP no disponible; última salida preservada",
       "currency": [
         "ARS"
       ],
       "unit": [
         "TN"
       ],
-      "requested_date": "2026-12-30",
-      "attempted_at": "2026-12-30T03:14:21.896510+00:00",
-      "diagnostic_note": null,
+      "requested_date": "2026-12-31",
+      "attempted_at": "2026-12-31T03:23:49.373742+00:00",
+      "diagnostic_note": "Servicio HTTP no disponible; última salida preservada",
       "evidence": null,
       "historical_coverage": {
         "oldest_verified_date": "1996-01-01",
@@ -80,19 +80,19 @@
       "frequency": "diaria",
       "last_observation_date": "2026-12-28",
       "last_successful_update": "2026-12-30T03:14:23.997371Z",
-      "status": "UPDATED",
+      "status": "SOURCE_UNAVAILABLE",
       "automatic_update": true,
       "workflow": "magyp-commodities-review.yml",
-      "notes": "Familia independiente; sin interpolación.",
+      "notes": "Familia independiente; sin interpolación. Servicio HTTP no disponible; última salida preservada",
       "currency": [
         "ARS"
       ],
       "unit": [
         "TN"
       ],
-      "requested_date": "2026-12-30",
-      "attempted_at": "2026-12-30T03:14:24.224885+00:00",
-      "diagnostic_note": null,
+      "requested_date": "2026-12-31",
+      "attempted_at": "2026-12-31T03:23:51.559296+00:00",
+      "diagnostic_note": "Servicio HTTP no disponible; última salida preservada",
       "evidence": null,
       "historical_coverage": {
         "oldest_verified_date": "2018-01-02",
@@ -141,10 +141,10 @@
       "frequency": "diaria cuando publica",
       "last_observation_date": "2026-12-29",
       "last_successful_update": "2026-12-30T03:14:27.796121Z",
-      "status": "UPDATED",
+      "status": "SOURCE_UNAVAILABLE",
       "automatic_update": true,
       "workflow": "magyp-commodities-review.yml",
-      "notes": "Familia independiente; sin interpolación. D.E.R. sólo histórico.",
+      "notes": "Familia independiente; sin interpolación. D.E.R. sólo histórico. Servicio HTTP no disponible; última salida preservada",
       "currency": [
         "ARS",
         "Sin identificar"
@@ -153,9 +153,9 @@
         "Sin identificar",
         "TN"
       ],
-      "requested_date": "2026-12-30",
-      "attempted_at": "2026-12-30T03:14:27.879963+00:00",
-      "diagnostic_note": null,
+      "requested_date": "2026-12-31",
+      "attempted_at": "2026-12-31T03:23:53.605397+00:00",
+      "diagnostic_note": "Servicio HTTP no disponible; última salida preservada",
       "evidence": null,
       "historical_coverage": {
         "oldest_verified_date": "2007-01-16",
@@ -205,19 +205,19 @@
       "frequency": "diaria cuando publica",
       "last_observation_date": "2026-12-18",
       "last_successful_update": "2026-12-19T01:52:35.739984Z",
-      "status": "NO_PUBLICATION",
+      "status": "SOURCE_UNAVAILABLE",
       "automatic_update": true,
       "workflow": "magyp-commodities-review.yml",
-      "notes": "Familia independiente; sin interpolación.",
+      "notes": "Familia independiente; sin interpolación. Servicio HTTP no disponible; última salida preservada",
       "currency": [
         "Sin identificar"
       ],
       "unit": [
         "Sin identificar"
       ],
-      "requested_date": "2026-12-30",
-      "attempted_at": "2026-12-30T03:14:29.998894+00:00",
-      "diagnostic_note": null,
+      "requested_date": "2026-12-31",
+      "attempted_at": "2026-12-31T03:23:55.799219+00:00",
+      "diagnostic_note": "Servicio HTTP no disponible; última salida preservada",
       "evidence": null,
       "historical_coverage": {
         "oldest_verified_date": "1993-01-04",
@@ -314,19 +314,19 @@
       "frequency": "diaria cuando publica",
       "last_observation_date": "2026-12-29",
       "last_successful_update": "2026-12-30T03:14:31.971413Z",
-      "status": "UPDATED",
+      "status": "SOURCE_UNAVAILABLE",
       "automatic_update": true,
       "workflow": "magyp-commodities-review.yml",
-      "notes": "Familia independiente; sin interpolación.",
+      "notes": "Familia independiente; sin interpolación. Servicio HTTP no disponible; última salida preservada",
       "currency": [
         "USD"
       ],
       "unit": [
         "TN"
       ],
-      "requested_date": "2026-12-30",
-      "attempted_at": "2026-12-30T03:14:32.361606+00:00",
-      "diagnostic_note": null,
+      "requested_date": "2026-12-31",
+      "attempted_at": "2026-12-31T03:23:57.972812+00:00",
+      "diagnostic_note": "Servicio HTTP no disponible; última salida preservada",
       "evidence": null,
       "historical_coverage": {
         "oldest_verified_date": "1995-01-02",
